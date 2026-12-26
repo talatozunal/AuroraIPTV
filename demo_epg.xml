@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="Aurora IPTV Demo">
+  <channel id="apple.bipbop.1">
+    <display-name>Apple HLS Test 1 (BipBop)</display-name>
+  </channel>
+  <channel id="apple.bipbop.2">
+    <display-name>Apple HLS Basic 4x3</display-name>
+  </channel>
+  <channel id="blender.tears">
+    <display-name>Tears of Steel (Open Movie)</display-name>
+  </channel>
+  <channel id="mux.bunny">
+    <display-name>Big Buck Bunny (Demo)</display-name>
+  </channel>
+
+  <programme start="20260101000000 +0000" stop="20271231235959 +0000" channel="apple.bipbop.1">
+    <title lang="en">Apple Adaptive Bitrate Live Test Stream</title>
+    <desc lang="en">Continuous royalty-free HLS test stream for player and EPG verification.</desc>
+  </programme>
+  <programme start="20260101000000 +0000" stop="20271231235959 +0000" channel="apple.bipbop.2">
+    <title lang="en">Apple 4x3 Standard HLS Broadcast</title>
+    <desc lang="en">Standard resolution test stream provided by Apple Developer CDN.</desc>
+  </programme>
+  <programme start="20260101000000 +0000" stop="20271231235959 +0000" channel="blender.tears">
+    <title lang="en">Tears of Steel (Sci-Fi Short Film)</title>
+    <desc lang="en">Open-source Creative Commons film produced by Blender Foundation.</desc>
+  </programme>
+  <programme start="20260101000000 +0000" stop="20271231235959 +0000" channel="mux.bunny">
+    <title lang="en">Big Buck Bunny (Animated Feature)</title>
+    <desc lang="en">Open-source Creative Commons animated short film stream.</desc>
+  </programme>
+</tv>
