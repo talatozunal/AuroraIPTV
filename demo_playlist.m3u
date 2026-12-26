@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="apple.bipbop.1" tvg-name="Apple HLS Test Stream 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" group-title="Test Streams",Apple HLS Test 1 (BipBop)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="apple.bipbop.2" tvg-name="Apple HLS Basic Stream" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" group-title="Test Streams",Apple HLS Basic 4x3
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+#EXTINF:-1 tvg-id="blender.tears" tvg-name="Tears of Steel (4K/HD)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0c/Blender_logo_no_text.svg" group-title="Open Movies",Tears of Steel (Open Movie)
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="mux.bunny" tvg-name="Big Buck Bunny" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0c/Blender_logo_no_text.svg" group-title="Open Movies",Big Buck Bunny (Demo)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
